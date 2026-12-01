@@ -492,7 +492,7 @@ const Quran={
     if(hit(this.bBack,x,y)){S.tap();this.stopRec();this.mode='pick';return}}};
 
 // ---------- MENU (all games + star unlock) ----------
-const UNLOCK_ALL=false; // مؤقت للتجربة: رجّعها false لتفعيل الفتح بالنجوم
+const UNLOCK_ALL=true; // مؤقت للتجربة: رجّعها false لتفعيل الفتح بالنجوم
 const GAMES=[{k:'race',im:'b_car',l:'السِّبَاق',need:0,sc:()=>Pick},{k:'beach',im:'b_shell',l:'الصَّدَفَات',need:0,sc:()=>Beach},{k:'mem',im:'b_cards',l:'الذَّاكِرَة',need:0,sc:()=>Memory},{k:'wash',ic:'car_s_blue',c:['#99e9f2','#1098ad'],l:'غَسِيلُ السَّيَّارَة',need:2,sc:()=>Wash},
   {k:'learn',im:'b_paint',l:'أَتَعَلَّم',need:4,sc:()=>Learn},{k:'jump',im:'b_run',l:'الْقَفْز',need:6,sc:()=>Jump},{k:'puz',ic:'bg_beach',c:['#fcc2d7','#d6336c'],l:'الْبَازِل',need:8,sc:()=>Puzzle},{k:'quran',dr:1,c:['#b2f2bb','#2b8a3e'],l:'أَقْرَأُ الْقُرْآن',need:0,sc:()=>Quran}];
 Menu={
